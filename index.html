@@ -1,242 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,300;0,8..144,400;0,8..144,500;1,8..144,100&family=Roboto:wght@300&display=swap" rel="stylesheet">
-    <title>Alfred's Burger</title>
-    <link rel="stylesheet" href="./style/index.css">
-    <link rel="stylesheet" href="./style/home.css">
-    <link rel="stylesheet" href="./style/products.css">
+    <title>Boss Burger | Premium Gourmet Burgers</title>
+    <meta name="description"
+        content="Experience the best gourmet burgers in town. Premium ingredients, bold flavors, and a modern dining experience at Boss Burger.">
+    <link rel="stylesheet" href="./style/modern.css">
 </head>
+
 <body>
-    <div class="main">
-        <div class="home-section">
-           
+
+    <nav class="nav-main" id="navbar">
+        <div class="logo-container">
+            <img src="./assets/images/home-logo.png" alt="Boss Burger Logo">
+        </div>
+        <ul class="menu-container">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contacts">Contacts</a></li>
+            <li class="cart-admin-icons">
+                <a href="#"><img src="./assets/images/home-cart-icon.png" alt="Cart"></a>
+                <a href="#"><img src="./assets/images/home-admin-icon.png" alt="Account"></a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main">
+        <!-- Home Section -->
+        <section class="home-section" id="home">
             <div class="hero-main">
-                <div class="nav-main">
-                    <div class="logo-container">
-                        <img src="./assets/images/home-logo.png" alt="home logo">
-                    </div>
-                    <ul class="menu-container">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">Products</a></li>
-                        <li><a href="#">Contacts</a></li>
-                        <li><span></span></li>
-                        <li><a href="#"><img src="./assets/images/home-cart-icon.png" alt="home cart icon"></a></li>
-                        <li><a href="#"><img src="./assets/images/home-admin-icon.png" alt="home user icon"></a></li>
-                    </ul>
-                </div>
                 <div class="hero-text-container">
-                    <h1><span>boss</span> burger</h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
-                    <button>Order Now!</button>
+                    <h1><span>The Ultimate</span> Boss Burger</h1>
+                    <p>Savor the bold flavors of our flame-grilled patties, melted premium cheeses, and farm-fresh
+                        ingredients. Crafted for the true burger connoisseur.</p>
+                    <button onclick="document.getElementById('products').scrollIntoView()">Order Now!</button>
                 </div>
                 <div class="hero-image-container">
-                    <img src="./assets/images/home-hero-img.png" alt="home burger" >
+                    <img src="./assets/images/home-hero-img.png" alt="Signature Boss Burger">
                 </div>
             </div>
+        </section>
 
-        </div>
-        <div class="products-section">
-            <h2>START YOUR <span>ORDER TODAY</span></h2>
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+            <h2>Start Your <span>Order Today</span></h2>
             <div class="products-list">
+                <!-- Product 1 -->
                 <div class="product">
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>Classic <span>Burger</span></p>
-                            <p>PHP 45.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
                     <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-classic-burger.png" alt="product classic burger">
-                        </div>
+                        <img src="./assets/images/products-classic-burger.png" alt="Classic Burger">
                         <p>Classic <span>Burger</span></p>
                     </div>
                     <div class="price-container">
                         <p>PHP 45.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
                     </div>
                 </div>
-                <div class="product"> 
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>BBQ <span>Burger</span></p>
-                            <p>PHP 60.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
+
+                <!-- Product 2 -->
+                <div class="product">
                     <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-bbq-burger.png" alt="product bbq burger">
-                        </div>
+                        <img src="./assets/images/products-bbq-burger.png" alt="BBQ Burger">
                         <p>BBQ <span>Burger</span></p>
                     </div>
                     <div class="price-container">
                         <p>PHP 60.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
                     </div>
                 </div>
+
+                <!-- Product 3 -->
                 <div class="product">
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>Classic <span>Burger</span></p>
-                            <p>PHP 45.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
                     <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-classic-burger.png" alt="product classic burger">
-                        </div>
-                        <p>Classic <span>Burger</span></p>
-                    </div>
-                    <div class="price-container">
-                        <p>PHP 45.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
-                </div>
-                <div class="product">
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>Crispy <span>Burger</span></p>
-                            <p>PHP 50.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
-                    <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-crispy-burger.png" alt="product crispy burger">
-                        </div>
+                        <img src="./assets/images/products-crispy-burger.png" alt="Crispy Burger">
                         <p>Crispy <span>Burger</span></p>
                     </div>
                     <div class="price-container">
                         <p>PHP 50.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
                     </div>
                 </div>
+
+                <!-- Product 4 -->
                 <div class="product">
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>Flame Grilled <span>Burger</span></p>
-                            <p>PHP 65.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
                     <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-flame-grilled-burger.png" alt="product flame grilled burger">
-                        </div>
+                        <img src="./assets/images/products-flame-grilled-burger.png" alt="Flame Grilled Burger">
                         <p>Flame Grilled <span>Burger</span></p>
                     </div>
                     <div class="price-container">
                         <p>PHP 65.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
                     </div>
                 </div>
+
+                <!-- Product 5 -->
                 <div class="product">
-                    <div class="hover-details">
-                        <div class="price-container">
-                            <p>Grilled <span>Burger</span></p>
-                            <p>PHP 40.00</p>
-                        </div>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
-                    </div>
                     <div class="burger-container">
-                        <div class="image-container">
-                            <img src="./assets/images/products-grilled-burger.png" alt="product classic burger">
-                        </div>
+                        <img src="./assets/images/products-grilled-burger.png" alt="Grilled Burger">
                         <p>Grilled <span>Burger</span></p>
                     </div>
                     <div class="price-container">
                         <p>PHP 40.00</p>
-                        <div class="image-container">
-                            <img src="./assets/images/products-cart-icon.png" alt="product cart icon">
-                        </div>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
+                    </div>
+                </div>
+
+                <!-- Product 6 (Bacon Burger from assets) -->
+                <div class="product">
+                    <div class="burger-container">
+                        <img src="./assets/images/contacts-bacon-burger.png" alt="Bacon Special">
+                        <p>Bacon <span>Special</span></p>
+                    </div>
+                    <div class="price-container">
+                        <p>PHP 75.00</p>
+                        <img src="./assets/images/products-cart-icon.png" alt="Add to cart">
                     </div>
                 </div>
             </div>
-        </div>  
-        <div class="contacts-section">
+        </section>
+
+        <!-- Contacts Section -->
+        <section class="contacts-section" id="contacts">
             <div class="image-container">
-              <img
-                src="./assets/images/contacts-bacon-burger.png"
-                alt="contacts bacon burger"
-              />
+                <img src="./assets/images/contacts-bg.png" alt="Contact Us">
             </div>
             <div class="form-container">
-              <form class="form-wrapper">
-                <h1><span>Leave</span> us a message</h1>
-                <input type="text" placeholder="First Name" />
-                <input type="text" placeholder="Last Name" />
-                <input type="text" placeholder="Phone" />
-                <input type="email" placeholder="Email" />
-                <textarea placeholder="Message"></textarea>
-                <button>SEND</button>
-              </form>
+                <form class="form-wrapper">
+                    <h1><span>Leave</span> us a message</h1>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+                    <input type="text" placeholder="Phone" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
             </div>
-          </div>
-          <div class="footer-section">
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer-section">
             <div class="content">
-              <div class="about-wrapper">
-                <h2>ABOUT</h2>
-                <a href="#">FAQs</a>
-                <a href="#">Terms & Conditions</a>
-              </div>
-              <div class="logo-wrapper">
-                <div class="image-container">
-                  <img src="./assets/images/home-logo.png" alt="footer logo" />
+                <div class="about-wrapper">
+                    <h2>About</h2>
+                    <a href="#">Our Story</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Terms & Conditions</a>
                 </div>
-                <a href="#">www.bossBurger.com</a>
-              </div>
-              <div class="contacts-wrapper">
-                <div class="content">
-                  <h2>CONTACTS</h2>
-                  <p>(+63) 9384257142</p>
-                  <div class="icon-wrapper">
-                    <div class="icon-container"  >
-                     <a href="https://www.facebook.com/profile.php?id=100038470354740" target="_blank">
-                      <img src="./assets/images/footer-fb-icon.png" alt="fb logo"  /></a>
-                    </div>
-                    <div class="icon-container">
-                      <img
-                        src="./assets/images/footer-youtube-icon.png"
-                        alt="youtube logo"
-                      />
-                    </div>
-                  </div>
+                <div class="logo-wrapper">
+                    <img src="./assets/images/home-logo.png" alt="Boss Burger Logo">
+                    <a href="#">www.bossBurger.com</a>
                 </div>
-              </div>
-              <div class="divider"></div>
-              <p class="copyright">© 2023 Alfred M. Porcales</p>
+                <div class="contacts-wrapper">
+                    <h2>Contacts</h2>
+                    <p>(+63) 938 425 7142</p>
+                    <p>hello@bossburger.com</p>
+                    <div class="icon-wrapper">
+                        <a href="#"><img src="./assets/images/footer-fb-icon.png" alt="Facebook"></a>
+                        <a href="#"><img src="./assets/images/footer-youtube-icon.png" alt="YouTube"></a>
+                    </div>
+                </div>
             </div>
-          </div>
-        
-    </div>
+            <p class="copyright">© 2026 Boss Burger. Designed with passion by Alfred M. Porcales & Antigravity.</p>
+        </footer>
+    </main>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.onscroll = () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        };
+    </script>
 </body>
+
 </html>
